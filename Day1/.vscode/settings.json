@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "day1_preprocessors.h": "c",
+        "stdio.h": "c",
+        "string.h": "c"
+    }
+}
